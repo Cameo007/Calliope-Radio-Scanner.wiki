@@ -16,5 +16,4 @@ This is the specification that is used by rust and  the calliope mini to communi
 | ``LOG:<CHANNEL>;<NUM>`` | Reports that in channel ``<CHANNEL>``, the number ``<NUM>`` was recieved. |
 | ``LOG:<CHANNEL>;"<STR>"`` | Reports that in channel ``<CHANNEL>``, the string ``<STR>`` was recieved. |
 | ``LOG:<CHANNEL>;{"<KEY>":"<VAL>"}`` | Reports that in channel ``<CHANNEL>``, the pair of key ``<KEY>`` and value ``<VAL>`` was recieved. |
-| ``IAM:<MODE>`` | Answer to ``WHOAREYOU``. Sends the current mode of the calliope as ``<MODE>``. |
-| ``USED:<BOOL>`` | Answer to ``USED``. Sends if the calliope was connected before as ``<BOOL>``. |
+| ``MODE:<MODE>`` | Answer to ``MODE``. Sends the current mode of the calliope as ``<MODE>``. |
