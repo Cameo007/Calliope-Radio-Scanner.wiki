@@ -1,6 +1,6 @@
 This is the specification that is used by rust and the frontend to communicate with the server via HTTP.
 
-## Rust to API
+## API-Spec HTTP
 ### GET ``/activate/<CHANNEL>``
 Report that a device listening ``<CHANNEL>`` is now active.
 #### ``[SUC]`` Result Success
@@ -100,9 +100,9 @@ The obj is the data submitted to actions that were requested via the ``/action/<
 Takes unspecified query arguments. These are converted to a dict and shown in the response as json in ``action``, as well as added to the queue.
 ```json
 {
-            "action": {},
-            "success": "The action was added to the queue"
-        }
+    "action": {},
+    "success": "The action was added to the queue"
+}
 ```
 
 #### ``[ERR]`` Result Channel not listening
@@ -113,5 +113,32 @@ Takes unspecified query arguments. These are converted to a dict and shown in th
 }
 ```
 
-## Frontend to API
-...
+### GET ``/get``
+Get all data the server has saved about devices.
+#### ``[SUC]`` Result Success
+Returns an object of channel:device, each containing the corresponding response of ``/get/<CHANNEL>``
+```json
+{}
+```
+
+    <p><h2><a href="http://212.227.8.25:8123/logs">/log/0</a></h2>
+    This will show the list of recoreded signals.
+    <h3>Responses:</h3>
+    <h4>Success</h4>
+    <pre>
+        {
+            "signals": [] // the format used with the get args
+        }
+    </pre>
+    </p>
+
+    <p><h2><a href="http://212.227.8.25:8123/logs">/logs</a></h2>
+    This will show the list of recoreded signals.
+    <h3>Responses:</h3>
+    <h4>Success</h4>
+    <pre>
+        {
+            "signals": [] // the format used with the get args
+        }
+    </pre>
+    </p>
