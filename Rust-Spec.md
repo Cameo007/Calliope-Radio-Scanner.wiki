@@ -4,7 +4,7 @@ This is the specification that is used by rust and  the calliope mini to communi
 | Signal | Meaning |
 | ------ | ------- |
 | ``COMMUNICATOR:<CHANNEL>`` | Change the mode of the Calliope mini. In this mode the Calliope scans a single channel and sends logs to the middleware) |
-| ``SCANNER:<CHANNEL>;<FREQUENCY>`` | Change the mode of the Calliope mini. In this mode the Calliope scans the network for networks by searching each network manually and listening for singals. |
+| ``SCANNER:<FREQUENCY>`` | Change the mode of the Calliope mini. In this mode the Calliope scans the network for networks by searching each network manually and listening for singals. |
 | ``TESTER:<CHANNEL>`` | Change the mode of the Calliope mini. In this mode the Calliope sends test signals on a specified channel. |
 | ``MODE`` | Ask for the current mode. Answer is the last ``MODE`` sent or an empty string if the device was not used yet. | 
 | ``SCANNER:RESTART`` | Restarts the scanner. The scannner will resume scanning at channel 0. |
