@@ -9,3 +9,12 @@ This is the specification that is used by rust and  the calliope mini to communi
 | ``SCANNER:RESTART`` | Restarts the scanner. The scannner will resume scanning at channel 0. |
 | ``COMMUNICATOR_CHANNEL:<CHANNEL>`` | Set the channel the communicator should use in the future. |
 | ``TESTER_CHANNEL:<CHANNEL>`` | Set the channel the tester should usein the future for testing. |
+
+## Calliope to Rust
+| Signal | Meaning |
+| ------ | ------- |
+| ``CHANNEL_FOUND:<CHANNEL>`` | Reports that the scanner found a channel on channel_id ``<CHANNEL>`` |
+| ``LOG:<CHANNEL>;<NUM>`` | Reports that in channel ``<CHANNEL>``, the number ``<NUM>`` was recieved. |
+| ``LOG:<CHANNEL>;"<STR>"`` | Reports that in channel ``<CHANNEL>``, the string ``<STR>`` was recieved. |
+| ``LOG:<CHANNEL>;{"<KEY>":"<VAL>"}`` | Reports that in channel ``<CHANNEL>``, the pair of key ``<KEY>`` and value ``<VAL>`` was recieved. |
+| ``IAM:<MODE>`` | Answer to ``WHOAREYOU``. Sents the current mode of the calliope as ``<MODE>``. |
