@@ -1,7 +1,7 @@
 Welcome to the Calliope-Radio-Scanner wiki!
 
 The Program is split up into 4 parts:  
-- The "antenna", written in Scratch on the Calliope Mini itself. You can find the .hex file [here](https://github.com/Cameo007/Calliope-Radio-Scanner/blob/main/crs.hex).  
+- The "antenna", written in Scratch on the Calliope Mini itself. You can find the .hex file [here](https://github.com/Cameo007/Calliope-Radio-Scanner/blob/main/crs-antenna.hex).  
 - The middleware, written in Rust communicates between the Calliope via USB/serial and the server. But it can also be used without the server.
 - The backend (in Python, Flask). It transmitts data between the Rust middleware and the frontend. The code is [here](https://github.com/Cameo007/Calliope-Radio-Scanner/blob/main/crs-server.py).  
 - The frontend, a website, where you can watch the traffic or resend it.
